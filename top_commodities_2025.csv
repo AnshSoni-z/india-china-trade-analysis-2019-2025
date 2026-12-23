@@ -1,0 +1,1318 @@
+year,reporter_iso,reporter,trade_flow,partner_iso,partner,hs_code,commodity,cifvalue,fobvalue,trade_value_usd
+2019,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,19080250.87,0,19080250.87
+2021,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,0,37034.47,37034.47
+2019,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,0,18997541.25,18997541.25
+2020,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,0,57315.082,57315.082
+2020,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,4797285.65,0,4797285.65
+2021,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,628049.408,0,628049.408
+2019,IND,India,Import,CHN,China,30,Pharmaceutical products,185994184.9,0,185994184.9
+2021,IND,India,Export,CHN,China,30,Pharmaceutical products,0,55415340.74,55415340.74
+2019,IND,India,Export,CHN,China,30,Pharmaceutical products,0,44324465.35,44324465.35
+2020,IND,India,Export,CHN,China,30,Pharmaceutical products,0,51191256.93,51191256.93
+2020,IND,India,Import,CHN,China,30,Pharmaceutical products,184860833,0,184860833
+2021,IND,India,Import,CHN,China,30,Pharmaceutical products,215756158,0,215756158
+2019,IND,India,Import,CHN,China,31,Fertilizers,2088321661,0,2088321661
+2021,IND,India,Export,CHN,China,31,Fertilizers,0,2916453.571,2916453.571
+2024,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1586668875,,1586668875
+2025,IND,India,Import,CHN,China,38,Chemical products n.e.c.,2008460670,,2008460670
+2019,IND,India,Export,CHN,China,31,Fertilizers,0,2288661.96,2288661.96
+2020,IND,India,Export,CHN,China,31,Fertilizers,0,2320596.665,2320596.665
+2022,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1706417552,,1706417552
+2024,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,202995622,,202995622
+2025,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,283238552.8,,283238552.8
+2022,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,215224926,,215224926
+2022,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,,26604465.72,26604465.72
+2023,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,204342328.4,,204342328.4
+2025,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,,33420968.41,33420968.41
+2024,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,,28892472.86,28892472.86
+2023,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,,27928023.54,27928023.54
+2019,IND,India,Import,CHN,China,65,Headgear and parts thereof,20886333.28,0,20886333.28
+2021,IND,India,Export,CHN,China,65,Headgear and parts thereof,0,274880.537,274880.537
+2019,IND,India,Export,CHN,China,65,Headgear and parts thereof,0,391198.885,391198.885
+2020,IND,India,Export,CHN,China,65,Headgear and parts thereof,0,302604.525,302604.525
+2020,IND,India,Import,CHN,China,65,Headgear and parts thereof,17174994.61,0,17174994.61
+2021,IND,India,Import,CHN,China,65,Headgear and parts thereof,19411276.83,0,19411276.83
+2024,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,313701170.5,,313701170.5
+2025,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,427520749.3,,427520749.3
+2022,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,293374568.3,,293374568.3
+2022,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,,3533944.478,3533944.478
+2023,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,296834006.5,,296834006.5
+2025,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,,3839462.327,3839462.327
+2024,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,,3581629.899,3581629.899
+2023,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,,5506688.294,5506688.294
+2022,IND,India,Import,CHN,China,40,Rubber and articles thereof,361360813.7,,361360813.7
+2022,IND,India,Export,CHN,China,40,Rubber and articles thereof,,71764528.84,71764528.84
+2025,IND,India,Export,CHN,China,40,Rubber and articles thereof,,79909222.9,79909222.9
+2024,IND,India,Export,CHN,China,40,Rubber and articles thereof,,75986680.76,75986680.76
+2023,IND,India,Import,CHN,China,40,Rubber and articles thereof,403505809.7,,403505809.7
+2023,IND,India,Export,CHN,China,40,Rubber and articles thereof,,65370840.9,65370840.9
+2024,IND,India,Import,CHN,China,40,Rubber and articles thereof,410036558.3,,410036558.3
+2025,IND,India,Import,CHN,China,40,Rubber and articles thereof,490431671.9,,490431671.9
+2019,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,416757074.3,0,416757074.3
+2021,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,0,13702428.72,13702428.72
+2019,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,0,4962902.074,4962902.074
+2020,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,0,4629594.909,4629594.909
+2020,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,291193483.2,0,291193483.2
+2021,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,474364353.4,0,474364353.4
+2025,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",,22884446.64,22884446.64
+2022,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",250012007.8,,250012007.8
+2022,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",,16493367.34,16493367.34
+2024,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",,15302060.66,15302060.66
+2023,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",275325511.7,,275325511.7
+2023,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",,17088543.13,17088543.13
+2024,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",289817277.4,,289817277.4
+2025,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",319036386.1,,319036386.1
+2019,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",181014863.7,0,181014863.7
+2021,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",0,150611322.9,150611322.9
+2019,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",0,70313729.61,70313729.61
+2020,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",0,115192548.5,115192548.5
+2020,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",135728098.8,0,135728098.8
+2021,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",182148670.5,0,182148670.5
+2024,IND,India,Import,CHN,China,74,Copper and articles thereof,555548946.5,,555548946.5
+2025,IND,India,Export,CHN,China,74,Copper and articles thereof,,555792831,555792831
+2022,IND,India,Import,CHN,China,74,Copper and articles thereof,368944096.6,,368944096.6
+2022,IND,India,Export,CHN,China,74,Copper and articles thereof,,541417384.7,541417384.7
+2024,IND,India,Export,CHN,China,74,Copper and articles thereof,,398494492.9,398494492.9
+2023,IND,India,Import,CHN,China,74,Copper and articles thereof,335139480.7,,335139480.7
+2023,IND,India,Export,CHN,China,74,Copper and articles thereof,,350789549.7,350789549.7
+2025,IND,India,Import,CHN,China,74,Copper and articles thereof,755405613.3,,755405613.3
+2019,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,81360375.95,0,81360375.95
+2021,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,0,142456703.4,142456703.4
+2019,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,0,95263826.82,95263826.82
+2020,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,0,96389519.54,96389519.54
+2020,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,51120160.42,0,51120160.42
+2021,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,80228830.03,0,80228830.03
+2024,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",16717791.4,,16717791.4
+2025,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",,90152.929,90152.929
+2025,IND,India,Export,CHN,China,69,Ceramic products,,7604425.202,7604425.202
+2022,IND,India,Import,CHN,China,69,Ceramic products,501804845.8,,501804845.8
+2022,IND,India,Export,CHN,China,69,Ceramic products,,8411612.408,8411612.408
+2022,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",22357029.04,,22357029.04
+2022,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",,1910764.964,1910764.964
+2024,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",,125194.001,125194.001
+2024,IND,India,Export,CHN,China,69,Ceramic products,,9851599,9851599
+2024,IND,India,Import,CHN,China,69,Ceramic products,498543947.5,,498543947.5
+2025,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",20555890.02,,20555890.02
+2025,IND,India,Import,CHN,China,69,Ceramic products,579718140,,579718140
+2023,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",18807873.13,,18807873.13
+2023,IND,India,Import,CHN,China,69,Ceramic products,486851860.4,,486851860.4
+2023,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",,177235.298,177235.298
+2023,IND,India,Export,CHN,China,69,Ceramic products,,7465099.562,7465099.562
+2019,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,36782313.58,0,36782313.58
+2021,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,0,72424932.96,72424932.96
+2019,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,0,59955693.19,59955693.19
+2020,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,0,40670118.77,40670118.77
+2020,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,23876520.06,0,23876520.06
+2021,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,26765407.62,0,26765407.62
+2024,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,1518747.111,,1518747.111
+2025,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,1794597.772,,1794597.772
+2022,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,1158507.74,,1158507.74
+2022,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,,265284.889,265284.889
+2023,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,717734.68,,717734.68
+2025,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,,133535.622,133535.622
+2024,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,,345355.146,345355.146
+2023,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,,513923.205,513923.205
+2024,IND,India,Import,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",16635395.39,,16635395.39
+2025,IND,India,Import,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",214429833.7,,214429833.7
+2022,IND,India,Import,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",12108063.09,,12108063.09
+2022,IND,India,Export,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",,655204248.8,655204248.8
+2023,IND,India,Import,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",13465479.14,,13465479.14
+2025,IND,India,Export,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",,834565390.3,834565390.3
+2024,IND,India,Export,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",,842791945.3,842791945.3
+2023,IND,India,Export,CHN,China,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",,723539883.8,723539883.8
+2025,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,,7630637.528,7630637.528
+2025,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,74311478.65,,74311478.65
+2022,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,34461540.26,,34461540.26
+2022,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,,2256642.327,2256642.327
+2023,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,,5808021.184,5808021.184
+2023,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,38505134.42,,38505134.42
+2024,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,,6177753.884,6177753.884
+2024,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,50297069.66,,50297069.66
+2022,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",1227123317,,1227123317
+2022,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",,136790047.1,136790047.1
+2022,IND,India,Import,CHN,China,50,Silk,141402285.6,,141402285.6
+2022,IND,India,Export,CHN,China,50,Silk,,18144725.6,18144725.6
+2025,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",,131268690.2,131268690.2
+2025,IND,India,Export,CHN,China,50,Silk,,30719945.36,30719945.36
+2024,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",,97178424.05,97178424.05
+2024,IND,India,Export,CHN,China,50,Silk,,31941982.57,31941982.57
+2024,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",1236164037,,1236164037
+2024,IND,India,Import,CHN,China,50,Silk,67878715.6,,67878715.6
+2025,IND,India,Import,CHN,China,50,Silk,76625308.29,,76625308.29
+2025,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",1617620634,,1617620634
+2023,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",1250740919,,1250740919
+2023,IND,India,Import,CHN,China,50,Silk,97999637.55,,97999637.55
+2023,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",,112331086,112331086
+2023,IND,India,Export,CHN,China,50,Silk,,34070402.09,34070402.09
+2019,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",26023750.96,0,26023750.96
+2021,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",0,502296546.5,502296546.5
+2019,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",0,186487839.8,186487839.8
+2020,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",0,238521599.1,238521599.1
+2020,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",11260388.39,0,11260388.39
+2021,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",19429627.02,0,19429627.02
+2022,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1074584756,,1074584756
+2022,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",,1984967631,1984967631
+2025,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",,2365163394,2365163394
+2025,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",309639067.4,,309639067.4
+2023,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",,1180011241,1180011241
+2023,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",675498145.6,,675498145.6
+2024,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",,1224308956,1224308956
+2024,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",401633773.6,,401633773.6
+2019,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,23529602.31,0,23529602.31
+2021,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,0,186502.291,186502.291
+2022,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,478043.721,,478043.721
+2019,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,0,171191.533,171191.533
+2020,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,0,3855.678,3855.678
+2025,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,405701.915,,405701.915
+2020,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,33437800.61,0,33437800.61
+2021,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,50820022.16,0,50820022.16
+2023,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,780745.788,,780745.788
+2024,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,317871.51,,317871.51
+2019,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,204951891.7,0,204951891.7
+2021,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,0,26111075.4,26111075.4
+2019,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,0,35972797.93,35972797.93
+2020,IND,India,Export,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,0,22365960.17,22365960.17
+2020,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,135791316.9,0,135791316.9
+2021,IND,India,Import,CHN,China,61,Apparel and clothing accessories; knitted or crocheted,179041241.9,0,179041241.9
+2019,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",504182667,0,504182667
+2019,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",503668255.3,0,503668255.3
+2021,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",0,13199874.45,13199874.45
+2019,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",0,11553758.45,11553758.45
+2020,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",0,10867065.68,10867065.68
+2020,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",344357458.7,0,344357458.7
+2021,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",474927767.8,0,474927767.8
+2019,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,56210887.72,0,56210887.72
+2021,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,0,79773243.49,79773243.49
+2019,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,0,21112786.81,21112786.81
+2020,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,0,14996731.19,14996731.19
+2020,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,48764936.84,0,48764936.84
+2021,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,35457157,0,35457157
+2019,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",1332956.181,0,1332956.181
+2021,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",0,1029395720,1029395720
+2019,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",0,1378028881,1378028881
+2020,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",0,894571648.2,894571648.2
+2019,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",108176156.3,0,108176156.3
+2021,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",0,2973089.28,2973089.28
+2019,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",0,4358860.625,4358860.625
+2020,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",0,7166535.224,7166535.224
+2020,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",97429666.6,0,97429666.6
+2021,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",155648959.9,0,155648959.9
+2019,IND,India,Import,CHN,China,50,Silk,132139100.3,0,132139100.3
+2021,IND,India,Export,CHN,China,50,Silk,0,30684803.61,30684803.61
+2019,IND,India,Export,CHN,China,50,Silk,0,13336823.06,13336823.06
+2020,IND,India,Export,CHN,China,50,Silk,0,17030283.38,17030283.38
+2020,IND,India,Import,CHN,China,50,Silk,56644127.27,0,56644127.27
+2021,IND,India,Import,CHN,China,50,Silk,49177605.51,0,49177605.51
+2019,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",34279327.6,0,34279327.6
+2021,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",0,124083.887,124083.887
+2019,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",0,249472.947,249472.947
+2020,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",0,162182.039,162182.039
+2020,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",1953333.049,0,1953333.049
+2021,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",8022255.093,0,8022255.093
+2019,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,76976.377,0,76976.377
+2019,IND,India,Export,CHN,China,93,Arms and ammunition; parts and accessories thereof,0,3775.909,3775.909
+2020,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,54333.383,0,54333.383
+2021,IND,India,Import,CHN,China,93,Arms and ammunition; parts and accessories thereof,1244.252,0,1244.252
+2025,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",,1292682291,1292682291
+2022,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",13236193.35,,13236193.35
+2022,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",,1267375317,1267375317
+2024,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",,1118644580,1118644580
+2023,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",803345.852,,803345.852
+2023,IND,India,Export,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",,1245044083,1245044083
+2024,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",722705.716,,722705.716
+2025,IND,India,Import,CHN,China,3,"Fish and crustaceans, molluscs and other aquatic invertebrates",1760696.681,,1760696.681
+2019,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,403953103.5,0,403953103.5
+2021,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,0,202005.397,202005.397
+2019,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,0,953978.222,953978.222
+2020,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,0,591001.33,591001.33
+2020,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,298425437.3,0,298425437.3
+2021,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,493360815.2,0,493360815.2
+2022,IND,India,Import,CHN,China,52,Cotton,130929344.2,,130929344.2
+2022,IND,India,Export,CHN,China,52,Cotton,,161778226.9,161778226.9
+2025,IND,India,Export,CHN,China,52,Cotton,,323072465.1,323072465.1
+2024,IND,India,Export,CHN,China,52,Cotton,,430407966.5,430407966.5
+2023,IND,India,Import,CHN,China,52,Cotton,95176821.67,,95176821.67
+2023,IND,India,Export,CHN,China,52,Cotton,,833113645.3,833113645.3
+2024,IND,India,Import,CHN,China,52,Cotton,97326123.06,,97326123.06
+2025,IND,India,Import,CHN,China,52,Cotton,121379655.3,,121379655.3
+2024,IND,India,Import,CHN,China,55,Man-made staple fibres,249153912.3,,249153912.3
+2025,IND,India,Import,CHN,China,55,Man-made staple fibres,357182546.6,,357182546.6
+2022,IND,India,Import,CHN,China,55,Man-made staple fibres,520547867.2,,520547867.2
+2022,IND,India,Export,CHN,China,55,Man-made staple fibres,,15570175.45,15570175.45
+2023,IND,India,Import,CHN,China,55,Man-made staple fibres,358884742.8,,358884742.8
+2025,IND,India,Export,CHN,China,55,Man-made staple fibres,,23033649.54,23033649.54
+2024,IND,India,Export,CHN,China,55,Man-made staple fibres,,14559619.26,14559619.26
+2023,IND,India,Export,CHN,China,55,Man-made staple fibres,,23512137.36,23512137.36
+2019,IND,India,Import,CHN,China,88,"Aircraft, spacecraft and parts thereof",12876526.04,0,12876526.04
+2021,IND,India,Export,CHN,China,88,"Aircraft, spacecraft and parts thereof",0,10633202.35,10633202.35
+2019,IND,India,Export,CHN,China,88,"Aircraft, spacecraft and parts thereof",0,17142737.92,17142737.92
+2020,IND,India,Export,CHN,China,88,"Aircraft, spacecraft and parts thereof",0,5883908.857,5883908.857
+2020,IND,India,Import,CHN,China,88,"Aircraft, spacecraft and parts thereof",4100434.67,0,4100434.67
+2021,IND,India,Import,CHN,China,88,"Aircraft, spacecraft and parts thereof",1962135.891,0,1962135.891
+2025,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",,13940815.51,13940815.51
+2022,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",722600570.5,,722600570.5
+2022,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",,33792754.07,33792754.07
+2024,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",,24217087.87,24217087.87
+2023,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",720566946.4,,720566946.4
+2023,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",,67908379.86,67908379.86
+2024,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",857156854.7,,857156854.7
+2025,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",919776796.9,,919776796.9
+2025,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",,487321163.6,487321163.6
+2025,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",31657485.96,,31657485.96
+2022,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",30797915.69,,30797915.69
+2022,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",,381108154.7,381108154.7
+2023,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",,460197158.8,460197158.8
+2023,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",31421303.72,,31421303.72
+2024,IND,India,Export,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",,468714026.5,468714026.5
+2024,IND,India,Import,CHN,China,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",31369863.86,,31369863.86
+2019,IND,India,Import,CHN,China,78,Lead and articles thereof,4037498.16,0,4037498.16
+2021,IND,India,Export,CHN,China,78,Lead and articles thereof,0,288002.264,288002.264
+2019,IND,India,Export,CHN,China,78,Lead and articles thereof,0,6606616.196,6606616.196
+2020,IND,India,Export,CHN,China,78,Lead and articles thereof,0,13928.041,13928.041
+2020,IND,India,Import,CHN,China,78,Lead and articles thereof,3717555.673,0,3717555.673
+2021,IND,India,Import,CHN,China,78,Lead and articles thereof,791594.186,0,791594.186
+2019,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,136868036.1,0,136868036.1
+2021,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,0,38532695.36,38532695.36
+2019,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,0,37016318.98,37016318.98
+2020,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,0,9848751.992,9848751.992
+2020,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,97725527.93,0,97725527.93
+2021,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,137216573.5,0,137216573.5
+2025,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",,253505399.5,253505399.5
+2022,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2205401994,,2205401994
+2022,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",,206364521.9,206364521.9
+2024,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",,228722650.1,228722650.1
+2023,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2682276674,,2682276674
+2023,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",,226830897.1,226830897.1
+2024,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2853440102,,2853440102
+2025,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",3120956638,,3120956638
+2025,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,,1911710.783,1911710.783
+2022,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,547619149.7,,547619149.7
+2022,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,,507926.592,507926.592
+2024,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,,362206.79,362206.79
+2023,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,547638353.1,,547638353.1
+2023,IND,India,Export,CHN,China,60,Fabrics; knitted or crocheted,,331790.642,331790.642
+2024,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,653780517.7,,653780517.7
+2025,IND,India,Import,CHN,China,60,Fabrics; knitted or crocheted,755703989.7,,755703989.7
+2025,IND,India,Export,CHN,China,39,Plastics and articles thereof,,212085341.7,212085341.7
+2022,IND,India,Import,CHN,China,39,Plastics and articles thereof,5442474238,,5442474238
+2022,IND,India,Export,CHN,China,39,Plastics and articles thereof,,275623677.3,275623677.3
+2024,IND,India,Export,CHN,China,39,Plastics and articles thereof,,304673885.6,304673885.6
+2023,IND,India,Import,CHN,China,39,Plastics and articles thereof,5931952908,,5931952908
+2023,IND,India,Export,CHN,China,39,Plastics and articles thereof,,277921570.3,277921570.3
+2024,IND,India,Import,CHN,China,39,Plastics and articles thereof,6294046006,,6294046006
+2025,IND,India,Import,CHN,China,39,Plastics and articles thereof,6833047987,,6833047987
+2022,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",179641577.1,,179641577.1
+2022,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",,1291400.84,1291400.84
+2025,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",,2503803.412,2503803.412
+2024,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",,2634394.272,2634394.272
+2023,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",151546240.6,,151546240.6
+2023,IND,India,Export,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",,2470363.806,2470363.806
+2024,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",163427072.8,,163427072.8
+2025,IND,India,Import,CHN,China,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",163897433.1,,163897433.1
+2022,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",696582541,,696582541
+2022,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",,83845764.7,83845764.7
+2025,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",,52699731.26,52699731.26
+2024,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",,21248217.67,21248217.67
+2023,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1287838892,,1287838892
+2023,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",,46259353.5,46259353.5
+2024,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2883497131,,2883497131
+2025,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",5137234458,,5137234458
+2025,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",,872504795.4,872504795.4
+2022,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",229339516.6,,229339516.6
+2022,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",,986809458.9,986809458.9
+2024,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",,802061220.7,802061220.7
+2023,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",240502132.8,,240502132.8
+2023,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",,900059152.3,900059152.3
+2024,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",236319453.3,,236319453.3
+2025,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",279382264.2,,279382264.2
+2019,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,385291943.2,0,385291943.2
+2021,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,0,54366018.07,54366018.07
+2019,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,0,52235178.15,52235178.15
+2020,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,0,40671131.71,40671131.71
+2020,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,191654191.3,0,191654191.3
+2021,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,250875272,0,250875272
+2019,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,551180800.5,0,551180800.5
+2021,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,0,22598515.63,22598515.63
+2019,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,0,18613453.87,18613453.87
+2020,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,0,14251288.37,14251288.37
+2020,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,446319529.6,0,446319529.6
+2021,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,992673104.9,0,992673104.9
+2019,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",1460614353,0,1460614353
+2021,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",0,217024762.7,217024762.7
+2019,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",0,161268201.4,161268201.4
+2020,IND,India,Export,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",0,179947197.1,179947197.1
+2020,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",1577666981,0,1577666981
+2021,IND,India,Import,CHN,China,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2430638988,0,2430638988
+2019,IND,India,Import,CHN,China,69,Ceramic products,360705123.1,0,360705123.1
+2021,IND,India,Export,CHN,China,69,Ceramic products,0,8032633.636,8032633.636
+2019,IND,India,Export,CHN,China,69,Ceramic products,0,22679382.2,22679382.2
+2020,IND,India,Export,CHN,China,69,Ceramic products,0,23789547.37,23789547.37
+2020,IND,India,Import,CHN,China,69,Ceramic products,269596931.9,0,269596931.9
+2021,IND,India,Import,CHN,China,69,Ceramic products,366390456.9,0,366390456.9
+2019,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",1282598681,0,1282598681
+2021,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",0,168388867.6,168388867.6
+2019,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",0,85094438.88,85094438.88
+2020,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",0,96593829.38,96593829.38
+2020,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",1202998894,0,1202998894
+2021,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",1725000849,0,1725000849
+2022,IND,India,Export,CHN,China,10,Cereals,,670318145.8,670318145.8
+2025,IND,India,Export,CHN,China,10,Cereals,,95053145.18,95053145.18
+2024,IND,India,Export,CHN,China,10,Cereals,,57844622.84,57844622.84
+2023,IND,India,Import,CHN,China,10,Cereals,18496.034,,18496.034
+2023,IND,India,Export,CHN,China,10,Cereals,,64721229.81,64721229.81
+2024,IND,India,Import,CHN,China,10,Cereals,57570.14,,57570.14
+2019,IND,India,Import,CHN,China,29,Organic chemicals,8232331708,0,8232331708
+2021,IND,India,Export,CHN,China,29,Organic chemicals,0,2522223877,2522223877
+2019,IND,India,Export,CHN,China,29,Organic chemicals,0,3111026436,3111026436
+2020,IND,India,Export,CHN,China,29,Organic chemicals,0,2419784467,2419784467
+2020,IND,India,Import,CHN,China,29,Organic chemicals,8198196738,0,8198196738
+2021,IND,India,Import,CHN,China,29,Organic chemicals,11863208814,0,11863208814
+2024,IND,India,Import,CHN,China,79,Zinc and articles thereof,6719132.951,,6719132.951
+2025,IND,India,Import,CHN,China,79,Zinc and articles thereof,8774150.649,,8774150.649
+2022,IND,India,Import,CHN,China,79,Zinc and articles thereof,6919956.56,,6919956.56
+2022,IND,India,Export,CHN,China,79,Zinc and articles thereof,,1111055.976,1111055.976
+2023,IND,India,Import,CHN,China,79,Zinc and articles thereof,8072933.68,,8072933.68
+2025,IND,India,Export,CHN,China,79,Zinc and articles thereof,,11730854.11,11730854.11
+2024,IND,India,Export,CHN,China,79,Zinc and articles thereof,,6106235.487,6106235.487
+2023,IND,India,Export,CHN,China,79,Zinc and articles thereof,,1057571.979,1057571.979
+2024,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,35740130.1,,35740130.1
+2022,IND,India,Export,CHN,China,38,Chemical products n.e.c.,,205562409.3,205562409.3
+2023,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1595402695,,1595402695
+2025,IND,India,Export,CHN,China,38,Chemical products n.e.c.,,252189867.4,252189867.4
+2024,IND,India,Export,CHN,China,38,Chemical products n.e.c.,,201811306.5,201811306.5
+2020,IND,India,Import,CHN,China,31,Fertilizers,1673430536,0,1673430536
+2021,IND,India,Import,CHN,China,31,Fertilizers,2687498771,0,2687498771
+2023,IND,India,Export,CHN,China,38,Chemical products n.e.c.,,241729744.3,241729744.3
+2019,IND,India,Import,CHN,China,26,"Ores, slag and ash",31088745.39,0,31088745.39
+2021,IND,India,Export,CHN,China,26,"Ores, slag and ash",0,3482952719,3482952719
+2019,IND,India,Export,CHN,China,26,"Ores, slag and ash",0,2145262437,2145262437
+2020,IND,India,Export,CHN,China,26,"Ores, slag and ash",0,3494641492,3494641492
+2020,IND,India,Import,CHN,China,26,"Ores, slag and ash",33437185.25,0,33437185.25
+2021,IND,India,Import,CHN,China,26,"Ores, slag and ash",57543922.71,0,57543922.71
+2019,IND,India,Import,CHN,China,74,Copper and articles thereof,205049908.9,0,205049908.9
+2021,IND,India,Export,CHN,China,74,Copper and articles thereof,0,1333915470,1333915470
+2019,IND,India,Export,CHN,China,74,Copper and articles thereof,0,271447791.6,271447791.6
+2020,IND,India,Export,CHN,China,74,Copper and articles thereof,0,499408366.2,499408366.2
+2020,IND,India,Import,CHN,China,74,Copper and articles thereof,137135156.2,0,137135156.2
+2021,IND,India,Import,CHN,China,74,Copper and articles thereof,303756984.1,0,303756984.1
+2024,IND,India,Export,CHN,China,2,Meat and edible meat offal,,80070.04,80070.04
+2025,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,41097682.78,,41097682.78
+2022,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,29577166.28,,29577166.28
+2022,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,,44252291.81,44252291.81
+2023,IND,India,Import,CHN,China,41,Raw hides and skins (other than furskins) and leather,26992828.29,,26992828.29
+2025,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,,32064544.19,32064544.19
+2024,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,,46332963.68,46332963.68
+2023,IND,India,Export,CHN,China,41,Raw hides and skins (other than furskins) and leather,,51242073.8,51242073.8
+2019,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",22691314.86,0,22691314.86
+2021,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",0,226676.784,226676.784
+2019,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",0,841022.711,841022.711
+2020,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",0,172627.559,172627.559
+2020,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",14882417.61,0,14882417.61
+2021,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",20596090.3,0,20596090.3
+2019,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",48839979.87,0,48839979.87
+2021,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",0,2577358.262,2577358.262
+2019,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",0,8635142.936,8635142.936
+2020,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",0,714203.581,714203.581
+2020,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",26132765.79,0,26132765.79
+2021,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",32248321.79,0,32248321.79
+2019,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,3918261.915,0,3918261.915
+2021,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,0,3361628.092,3361628.092
+2019,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,0,7664997.917,7664997.917
+2020,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,0,2977438.012,2977438.012
+2020,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,4748706.822,0,4748706.822
+2021,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,7029292.813,0,7029292.813
+2019,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",482492548.3,0,482492548.3
+2021,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",0,19376909.13,19376909.13
+2019,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",0,20833548.18,20833548.18
+2020,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",0,19457188.24,19457188.24
+2020,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",292161587.6,0,292161587.6
+2021,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",503565565.9,0,503565565.9
+2019,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",1172562.131,0,1172562.131
+2021,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",0,452475.463,452475.463
+2019,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",0,985945.767,985945.767
+2020,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",0,4235887.235,4235887.235
+2020,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",2478401.497,0,2478401.497
+2021,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",1910274.937,0,1910274.937
+2019,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,1157950.85,0,1157950.85
+2021,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,0,410049.427,410049.427
+2019,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,0,1208226.206,1208226.206
+2020,IND,India,Export,CHN,China,18,Cocoa and cocoa preparations,0,837077.202,837077.202
+2020,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,698095.602,0,698095.602
+2021,IND,India,Import,CHN,China,18,Cocoa and cocoa preparations,1231513.184,0,1231513.184
+2025,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",,104026666.6,104026666.6
+2022,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",31880294.31,,31880294.31
+2022,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",,67191758.48,67191758.48
+2024,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",,33754368.51,33754368.51
+2023,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",13046729.84,,13046729.84
+2025,IND,India,Export,CHN,China,29,Organic chemicals,,1221929219,1221929219
+2022,IND,India,Import,CHN,China,29,Organic chemicals,13552914705,,13552914705
+2022,IND,India,Export,CHN,China,29,Organic chemicals,,1630388432,1630388432
+2024,IND,India,Export,CHN,China,29,Organic chemicals,,1234071910,1234071910
+2023,IND,India,Import,CHN,China,29,Organic chemicals,13273921015,,13273921015
+2023,IND,India,Export,CHN,China,29,Organic chemicals,,1235400658,1235400658
+2024,IND,India,Import,CHN,China,29,Organic chemicals,11124828936,,11124828936
+2025,IND,India,Import,CHN,China,29,Organic chemicals,11506939413,,11506939413
+2019,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,2520653.167,0,2520653.167
+2021,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,0,108462.943,108462.943
+2019,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,0,466629.386,466629.386
+2020,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,0,129545.843,129545.843
+2020,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,946003.354,0,946003.354
+2021,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,1467288.969,0,1467288.969
+2019,IND,India,Import,CHN,China,75,Nickel and articles thereof,66452641.8,0,66452641.8
+2021,IND,India,Export,CHN,China,75,Nickel and articles thereof,0,6390806.849,6390806.849
+2022,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,570604374.2,,570604374.2
+2022,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,,13086967.41,13086967.41
+2025,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,,8902864.26,8902864.26
+2023,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",,62708111.98,62708111.98
+2024,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",20646801.39,,20646801.39
+2025,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",22504457.32,,22504457.32
+2022,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",909981549.5,,909981549.5
+2022,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",,270193327,270193327
+2025,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",,211011513.9,211011513.9
+2024,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",,187187474.2,187187474.2
+2023,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",1009003600,,1009003600
+2023,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",,210900738.8,210900738.8
+2024,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",1135781373,,1135781373
+2025,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",1001562335,,1001562335
+2022,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",36185355.58,,36185355.58
+2022,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",,65720531.15,65720531.15
+2019,IND,India,Export,CHN,China,75,Nickel and articles thereof,0,38481400.65,38481400.65
+2020,IND,India,Export,CHN,China,75,Nickel and articles thereof,0,9343617.037,9343617.037
+2024,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,,5939559.162,5939559.162
+2024,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,636464924.7,,636464924.7
+2025,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,615401863.7,,615401863.7
+2020,IND,India,Import,CHN,China,75,Nickel and articles thereof,58882049.24,0,58882049.24
+2021,IND,India,Import,CHN,China,75,Nickel and articles thereof,57495142.17,0,57495142.17
+2023,IND,India,Import,CHN,China,83,Metal; miscellaneous products of base metal,596359542.1,,596359542.1
+2023,IND,India,Export,CHN,China,83,Metal; miscellaneous products of base metal,,11231798.16,11231798.16
+2025,IND,India,Export,CHN,China,73,Iron or steel articles,,131547051.9,131547051.9
+2022,IND,India,Import,CHN,China,73,Iron or steel articles,1892486882,,1892486882
+2022,IND,India,Export,CHN,China,73,Iron or steel articles,,86646551.19,86646551.19
+2024,IND,India,Export,CHN,China,73,Iron or steel articles,,89799913.18,89799913.18
+2023,IND,India,Import,CHN,China,73,Iron or steel articles,2035877788,,2035877788
+2023,IND,India,Export,CHN,China,73,Iron or steel articles,,91510567.14,91510567.14
+2024,IND,India,Import,CHN,China,73,Iron or steel articles,2189916248,,2189916248
+2025,IND,India,Import,CHN,China,73,Iron or steel articles,2629502615,,2629502615
+2025,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",,317018203.5,317018203.5
+2022,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",68444659.01,,68444659.01
+2021,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",0,378963062.5,378963062.5
+2019,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",0,85015083.61,85015083.61
+2020,IND,India,Export,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",0,250733890.2,250733890.2
+2020,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",317026728.3,0,317026728.3
+2021,IND,India,Import,CHN,China,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",454678844.9,0,454678844.9
+2024,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",353220395,,353220395
+2025,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",,4911494.696,4911494.696
+2022,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",247702126.1,,247702126.1
+2022,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",,4407701.571,4407701.571
+2024,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",,4015199.861,4015199.861
+2023,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",370352698.2,,370352698.2
+2023,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",,3953216.487,3953216.487
+2025,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",442938547.5,,442938547.5
+2019,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",569603837.8,0,569603837.8
+2021,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",0,329351408.5,329351408.5
+2019,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",0,310880908.4,310880908.4
+2020,IND,India,Export,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",0,284868015.2,284868015.2
+2020,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",520780832.1,0,520780832.1
+2021,IND,India,Import,CHN,China,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",884068053.3,0,884068053.3
+2022,IND,India,Import,CHN,China,31,Fertilizers,2337548183,,2337548183
+2022,IND,India,Export,CHN,China,31,Fertilizers,,2879523.706,2879523.706
+2024,IND,India,Import,CHN,China,31,Fertilizers,854118205.8,,854118205.8
+2025,IND,India,Export,CHN,China,31,Fertilizers,,2124641.531,2124641.531
+2024,IND,India,Export,CHN,China,31,Fertilizers,,3634892.683,3634892.683
+2023,IND,India,Import,CHN,China,31,Fertilizers,2606897879,,2606897879
+2023,IND,India,Export,CHN,China,31,Fertilizers,,2129434.232,2129434.232
+2025,IND,India,Import,CHN,China,31,Fertilizers,2160695784,,2160695784
+2019,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,126732053.3,0,126732053.3
+2021,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,0,28591755,28591755
+2019,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,0,57441864.85,57441864.85
+2020,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,0,38009642.77,38009642.77
+2020,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,167710026.8,0,167710026.8
+2021,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,100692345.7,0,100692345.7
+2025,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",,6067238.104,6067238.104
+2025,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",,9425798.26,9425798.26
+2022,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",12889700.65,,12889700.65
+2022,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",,5531497.069,5531497.069
+2022,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",217477917,,217477917
+2022,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",,5257712.519,5257712.519
+2024,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",,6146268.165,6146268.165
+2024,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",,7548907.593,7548907.593
+2024,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",35279897.06,,35279897.06
+2024,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",405389576.5,,405389576.5
+2025,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",51011196.87,,51011196.87
+2025,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",451958471.7,,451958471.7
+2023,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",26225200.68,,26225200.68
+2023,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",439264821.9,,439264821.9
+2023,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",,8976798.864,8976798.864
+2023,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",,5357960.567,5357960.567
+2019,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",23206395.61,0,23206395.61
+2021,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",0,38055936.62,38055936.62
+2019,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",0,96298853.17,96298853.17
+2020,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",0,42810960.63,42810960.63
+2020,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",26512743.85,0,26512743.85
+2021,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",29027459.1,0,29027459.1
+2019,IND,India,Import,CHN,China,40,Rubber and articles thereof,283533025.4,0,283533025.4
+2021,IND,India,Export,CHN,China,40,Rubber and articles thereof,0,80169405.88,80169405.88
+2019,IND,India,Export,CHN,China,40,Rubber and articles thereof,0,63216058.02,63216058.02
+2020,IND,India,Export,CHN,China,40,Rubber and articles thereof,0,82115667.54,82115667.54
+2020,IND,India,Import,CHN,China,40,Rubber and articles thereof,196176203.4,0,196176203.4
+2021,IND,India,Import,CHN,China,40,Rubber and articles thereof,276245678.6,0,276245678.6
+2024,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",353960977,,353960977
+2025,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",,8041066.13,8041066.13
+2022,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",458874817.4,,458874817.4
+2022,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",,1913263.222,1913263.222
+2024,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",,7680210.782,7680210.782
+2023,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",364705638.8,,364705638.8
+2023,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",,4825550.662,4825550.662
+2025,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",376875738.1,,376875738.1
+2022,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",794369026.1,,794369026.1
+2022,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",,10609493.26,10609493.26
+2025,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",,18031161.76,18031161.76
+2024,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",,10345500.37,10345500.37
+2023,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",769377913.2,,769377913.2
+2023,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",,9574683.673,9574683.673
+2024,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",853611452.3,,853611452.3
+2025,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",1021807195,,1021807195
+2025,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",,12197511.66,12197511.66
+2022,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",24886465.82,,24886465.82
+2022,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",,6684332.724,6684332.724
+2024,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",,11570145.67,11570145.67
+2023,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",14777338.94,,14777338.94
+2023,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",,12356975.64,12356975.64
+2024,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",18406345.46,,18406345.46
+2025,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",19475317.24,,19475317.24
+2019,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,51817825.52,0,51817825.52
+2021,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,0,363981.042,363981.042
+2019,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,0,97871.72,97871.72
+2020,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,0,199858.767,199858.767
+2020,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,28430704.77,0,28430704.77
+2021,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,50921244.81,0,50921244.81
+2019,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,366548587.9,0,366548587.9
+2021,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,0,6899701.646,6899701.646
+2025,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,,1986454.49,1986454.49
+2019,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,0,6789971.233,6789971.233
+2020,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,0,6124505.413,6124505.413
+2022,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,8337548.921,,8337548.921
+2022,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,,2428444.869,2428444.869
+2024,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,,2675144.149,2675144.149
+2024,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,4729568.851,,4729568.851
+2025,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,2563808.619,,2563808.619
+2020,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,293822454.2,0,293822454.2
+2021,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,357073527.5,0,357073527.5
+2023,IND,India,Import,CHN,China,5,Animal originated products; not elsewhere specified or included,5293288.038,,5293288.038
+2023,IND,India,Export,CHN,China,5,Animal originated products; not elsewhere specified or included,,2890333.277,2890333.277
+2025,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",,21569320.57,21569320.57
+2022,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",533990991.4,,533990991.4
+2022,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",,24339661.69,24339661.69
+2024,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",,25576954,25576954
+2023,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",478368247.4,,478368247.4
+2023,IND,India,Export,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",,29101485.61,29101485.61
+2024,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",452110011.3,,452110011.3
+2025,IND,India,Import,CHN,China,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",544173416.9,,544173416.9
+2019,IND,India,Import,CHN,China,39,Plastics and articles thereof,2824126132,0,2824126132
+2021,IND,India,Export,CHN,China,39,Plastics and articles thereof,0,408372294.5,408372294.5
+2019,IND,India,Export,CHN,China,39,Plastics and articles thereof,0,970801900.1,970801900.1
+2020,IND,India,Export,CHN,China,39,Plastics and articles thereof,0,1005328781,1005328781
+2020,IND,India,Import,CHN,China,39,Plastics and articles thereof,2164828932,0,2164828932
+2021,IND,India,Import,CHN,China,39,Plastics and articles thereof,4170200163,0,4170200163
+2019,IND,India,Import,CHN,China,76,Aluminium and articles thereof,1037514749,0,1037514749
+2021,IND,India,Export,CHN,China,76,Aluminium and articles thereof,0,1265429464,1265429464
+2019,IND,India,Export,CHN,China,76,Aluminium and articles thereof,0,35068325.03,35068325.03
+2020,IND,India,Export,CHN,China,76,Aluminium and articles thereof,0,245572961.4,245572961.4
+2020,IND,India,Import,CHN,China,76,Aluminium and articles thereof,670920676.7,0,670920676.7
+2021,IND,India,Import,CHN,China,76,Aluminium and articles thereof,978448679.7,0,978448679.7
+2025,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",,67567585.83,67567585.83
+2024,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",,64895632.33,64895632.33
+2023,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",44807995.1,,44807995.1
+2023,IND,India,Export,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",,44012278.37,44012278.37
+2024,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",50923505.44,,50923505.44
+2025,IND,India,Import,CHN,China,13,"Lac; gums, resins and other vegetable saps and extracts",43372107.01,,43372107.01
+2025,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,,58900484.49,58900484.49
+2025,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,118560324.3,,118560324.3
+2022,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,346842954.9,,346842954.9
+2022,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,,86300987.84,86300987.84
+2023,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,,83176149.87,83176149.87
+2023,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,324119846.6,,324119846.6
+2024,IND,India,Export,CHN,China,64,Footwear; gaiters and the like; parts of such articles,,68643299.63,68643299.63
+2024,IND,India,Import,CHN,China,64,Footwear; gaiters and the like; parts of such articles,199105666.4,,199105666.4
+2019,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",19966000614,0,19966000614
+2021,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",0,986890150.9,986890150.9
+2019,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",0,827318029.4,827318029.4
+2020,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",0,638699940.1,638699940.1
+2020,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",17842378314,0,17842378314
+2021,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",26391476140,0,26391476140
+2025,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,,98472.873,98472.873
+2022,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,1682873.001,,1682873.001
+2022,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,,125219.894,125219.894
+2024,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,,32806.579,32806.579
+2023,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,1926987.994,,1926987.994
+2023,IND,India,Export,CHN,China,43,Furskins and artificial fur; manufactures thereof,,76010.732,76010.732
+2024,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,2068375.677,,2068375.677
+2025,IND,India,Import,CHN,China,43,Furskins and artificial fur; manufactures thereof,2378553.764,,2378553.764
+2019,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",172604215.7,0,172604215.7
+2021,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",0,21409292.11,21409292.11
+2019,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",0,20614221.57,20614221.57
+2020,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",0,25993302.42,25993302.42
+2020,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",222240024.2,0,222240024.2
+2021,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",173973960.5,0,173973960.5
+2019,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",113136819.6,0,113136819.6
+2019,IND,India,Import,CHN,China,45,Cork and articles of cork,922242.958,0,922242.958
+2021,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",0,23906623.67,23906623.67
+2021,IND,India,Export,CHN,China,45,Cork and articles of cork,0,59794.992,59794.992
+2019,IND,India,Export,CHN,China,45,Cork and articles of cork,0,76447.599,76447.599
+2019,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",0,19492495,19492495
+2020,IND,India,Export,CHN,China,45,Cork and articles of cork,0,65892.299,65892.299
+2020,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",0,22070567.76,22070567.76
+2020,IND,India,Import,CHN,China,45,Cork and articles of cork,394727.61,0,394727.61
+2020,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",108710810.3,0,108710810.3
+2021,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",131495551.9,0,131495551.9
+2021,IND,India,Import,CHN,China,45,Cork and articles of cork,399369.945,0,399369.945
+2019,IND,India,Import,CHN,China,99,Commodities not specified according to kind,449724485.8,0,449724485.8
+2021,IND,India,Export,CHN,China,99,Commodities not specified according to kind,0,911609.061,911609.061
+2019,IND,India,Export,CHN,China,99,Commodities not specified according to kind,0,389265.171,389265.171
+2020,IND,India,Export,CHN,China,99,Commodities not specified according to kind,0,679573.19,679573.19
+2020,IND,India,Import,CHN,China,99,Commodities not specified according to kind,360398040.6,0,360398040.6
+2021,IND,India,Import,CHN,China,99,Commodities not specified according to kind,252700311.3,0,252700311.3
+2025,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,,37012802.21,37012802.21
+2022,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,136754716.1,,136754716.1
+2022,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,,32989453.77,32989453.77
+2024,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,,31982250.95,31982250.95
+2023,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,164128268.8,,164128268.8
+2023,IND,India,Export,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,,31434872.06,31434872.06
+2024,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,151375536.7,,151375536.7
+2025,IND,India,Import,CHN,China,62,Apparel and clothing accessories; not knitted or crocheted,214067733,,214067733
+2019,IND,India,Import,CHN,China,70,Glass and glassware,630390984,0,630390984
+2021,IND,India,Export,CHN,China,70,Glass and glassware,0,29352274.68,29352274.68
+2019,IND,India,Export,CHN,China,70,Glass and glassware,0,27116305.69,27116305.69
+2020,IND,India,Export,CHN,China,70,Glass and glassware,0,22806915.91,22806915.91
+2020,IND,India,Import,CHN,China,70,Glass and glassware,443860389.3,0,443860389.3
+2021,IND,India,Import,CHN,China,70,Glass and glassware,633722433.8,0,633722433.8
+2019,IND,India,Import,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",501835.674,0,501835.674
+2021,IND,India,Export,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",0,1621086,1621086
+2019,IND,India,Export,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",0,1933677.451,1933677.451
+2020,IND,India,Export,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",0,1970474.534,1970474.534
+2020,IND,India,Import,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",1476878.254,0,1476878.254
+2021,IND,India,Import,CHN,China,16,"Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof",768298.415,0,768298.415
+2024,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",163709961.6,,163709961.6
+2025,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",,32824911.85,32824911.85
+2022,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",159840405.1,,159840405.1
+2022,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",,25000100.64,25000100.64
+2024,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",,25501390.71,25501390.71
+2023,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",162317668.8,,162317668.8
+2023,IND,India,Export,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",,25345873.01,25345873.01
+2025,IND,India,Import,CHN,China,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",201622855.7,,201622855.7
+2019,IND,India,Export,CHN,China,2,Meat and edible meat offal,0,85.227,85.227
+2019,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",61401884.95,0,61401884.95
+2021,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",0,37735638.5,37735638.5
+2019,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",0,6595311.865,6595311.865
+2020,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",0,11827653.77,11827653.77
+2020,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",60317555.73,0,60317555.73
+2021,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",76922772.84,0,76922772.84
+2024,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,9437544.808,,9437544.808
+2025,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,,16755696.52,16755696.52
+2022,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,8390507.876,,8390507.876
+2022,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,,147254660.9,147254660.9
+2024,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,,33431492.95,33431492.95
+2023,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,8737204.471,,8737204.471
+2023,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,,56072175.93,56072175.93
+2025,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,10250561.47,,10250561.47
+2025,IND,India,Export,CHN,China,45,Cork and articles of cork,,76635.457,76635.457
+2022,IND,India,Import,CHN,China,45,Cork and articles of cork,349050.809,,349050.809
+2022,IND,India,Export,CHN,China,45,Cork and articles of cork,,87603.483,87603.483
+2024,IND,India,Export,CHN,China,45,Cork and articles of cork,,55999.533,55999.533
+2023,IND,India,Import,CHN,China,45,Cork and articles of cork,638136.255,,638136.255
+2023,IND,India,Export,CHN,China,45,Cork and articles of cork,,5245.263,5245.263
+2024,IND,India,Import,CHN,China,45,Cork and articles of cork,1457401.995,,1457401.995
+2025,IND,India,Import,CHN,China,45,Cork and articles of cork,2057101.503,,2057101.503
+2024,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",600427904,,600427904
+2025,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",677421120.1,,677421120.1
+2022,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",502707904.4,,502707904.4
+2022,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",,10193788.34,10193788.34
+2023,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",551663484.2,,551663484.2
+2025,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",,13132115.03,13132115.03
+2024,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",,8138517.535,8138517.535
+2022,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",,116773689.5,116773689.5
+2024,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",,99575512.24,99575512.24
+2023,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",83883087.03,,83883087.03
+2023,IND,India,Export,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",,221924001.8,221924001.8
+2024,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",89552095.92,,89552095.92
+2025,IND,India,Import,CHN,China,23,"Food industries, residues and wastes thereof; prepared animal fodder",121337717.7,,121337717.7
+2019,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",68307344.36,0,68307344.36
+2019,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",0,16439.112,16439.112
+2020,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",0,3090031.186,3090031.186
+2020,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",52586492.23,0,52586492.23
+2021,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",103486021.8,0,103486021.8
+2019,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",202905783.4,0,202905783.4
+2021,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",0,3675297.199,3675297.199
+2019,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",0,3067163.651,3067163.651
+2020,IND,India,Export,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",0,2096530.764,2096530.764
+2023,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",,8491509.657,8491509.657
+2019,IND,India,Import,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,17779083.94,0,17779083.94
+2021,IND,India,Export,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,0,717702339.2,717702339.2
+2019,IND,India,Export,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,0,399043236.3,399043236.3
+2020,IND,India,Export,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,0,678520528.3,678520528.3
+2020,IND,India,Import,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,10296733.57,0,10296733.57
+2021,IND,India,Import,CHN,China,15,Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes,13492609.14,0,13492609.14
+2019,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,9475.624,0,9475.624
+2019,IND,India,Export,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,0,11.903,11.903
+2020,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,3185.594,0,3185.594
+2021,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,798.112,0,798.112
+2019,IND,India,Import,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",13873013150,0,13873013150
+2021,IND,India,Export,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",0,1036462624,1036462624
+2019,IND,India,Export,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",0,840502157.1,840502157.1
+2020,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",197255372.8,0,197255372.8
+2021,IND,India,Import,CHN,China,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",157739884.5,0,157739884.5
+2022,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",42202223.75,,42202223.75
+2022,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",,237796.441,237796.441
+2025,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",,1511167.007,1511167.007
+2024,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",,725163.09,725163.09
+2023,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",60980931.05,,60980931.05
+2023,IND,India,Export,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",,539138.418,539138.418
+2024,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",36598926.48,,36598926.48
+2025,IND,India,Import,CHN,China,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",36352869.09,,36352869.09
+2019,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",10037618.22,0,10037618.22
+2021,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",0,9602384.354,9602384.354
+2019,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",0,10082896.29,10082896.29
+2020,IND,India,Export,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",0,10359606.11,10359606.11
+2020,IND,India,Export,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",0,718921918.4,718921918.4
+2020,IND,India,Import,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",12371502344,0,12371502344
+2021,IND,India,Import,CHN,China,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",18796332084,0,18796332084
+2025,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",,1717838.162,1717838.162
+2022,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",10073687.01,,10073687.01
+2022,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",,1483758.547,1483758.547
+2024,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",,1377256.026,1377256.026
+2023,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",9412117.591,,9412117.591
+2023,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",,860656.413,860656.413
+2024,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",11489732.31,,11489732.31
+2025,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",13271117.05,,13271117.05
+2025,IND,India,Export,CHN,China,26,"Ores, slag and ash",,1849409195,1849409195
+2022,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,61945790.27,,61945790.27
+2022,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,,5122565.627,5122565.627
+2024,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,,10676667.61,10676667.61
+2020,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",13741491.17,0,13741491.17
+2021,IND,India,Import,CHN,China,8,"Fruit and nuts, edible; peel of citrus fruit or melons",9910772.132,0,9910772.132
+2019,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",1016484.973,0,1016484.973
+2021,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",0,992046.506,992046.506
+2025,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",,15366882.53,15366882.53
+2019,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",0,648143.08,648143.08
+2020,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",0,593315.441,593315.441
+2022,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",168473447.4,,168473447.4
+2022,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",,15247704.37,15247704.37
+2024,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",,16306689.81,16306689.81
+2024,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",186907687.3,,186907687.3
+2025,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",207927106.8,,207927106.8
+2020,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",562891.359,0,562891.359
+2021,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",848450.733,0,848450.733
+2023,IND,India,Import,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",171441248.2,,171441248.2
+2023,IND,India,Export,CHN,China,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",,13653752.66,13653752.66
+2024,IND,India,Export,CHN,China,26,"Ores, slag and ash",,2528461411,2528461411
+2024,IND,India,Import,CHN,China,26,"Ores, slag and ash",147405386.3,,147405386.3
+2025,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,74392027.32,,74392027.32
+2025,IND,India,Import,CHN,China,26,"Ores, slag and ash",187221785.6,,187221785.6
+2022,IND,India,Import,CHN,China,26,"Ores, slag and ash",56056314.36,,56056314.36
+2022,IND,India,Export,CHN,China,26,"Ores, slag and ash",,1070992268,1070992268
+2024,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,65211834.6,,65211834.6
+2025,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,,7031516.428,7031516.428
+2023,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,58138313.02,,58138313.02
+2023,IND,India,Import,CHN,China,26,"Ores, slag and ash",108256608.5,,108256608.5
+2023,IND,India,Export,CHN,China,26,"Ores, slag and ash",,3423347247,3423347247
+2023,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,,10792747.73,10792747.73
+2019,IND,India,Import,CHN,China,10,Cereals,117235.496,0,117235.496
+2021,IND,India,Export,CHN,China,10,Cereals,0,369411983.6,369411983.6
+2019,IND,India,Export,CHN,China,10,Cereals,0,469241.321,469241.321
+2020,IND,India,Export,CHN,China,10,Cereals,0,10614844.34,10614844.34
+2020,IND,India,Import,CHN,China,10,Cereals,37378.841,0,37378.841
+2019,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,42696000.86,0,42696000.86
+2021,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,0,18722400.65,18722400.65
+2019,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,0,9645240.697,9645240.697
+2020,IND,India,Export,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,0,6491669.213,6491669.213
+2020,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,67465613.33,0,67465613.33
+2021,IND,India,Import,CHN,China,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,58845323.95,0,58845323.95
+2019,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",342544781.6,0,342544781.6
+2021,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",0,11785874.16,11785874.16
+2019,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",0,13273891.55,13273891.55
+2020,IND,India,Export,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",0,11230176.53,11230176.53
+2020,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",325981085.6,0,325981085.6
+2021,IND,India,Import,CHN,China,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",483609678.1,0,483609678.1
+2022,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,721.004,,721.004
+2023,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,135492.465,,135492.465
+2023,IND,India,Export,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,,6139.877,6139.877
+2024,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,1731683.592,,1731683.592
+2022,IND,India,Import,CHN,China,70,Glass and glassware,856263419.5,,856263419.5
+2022,IND,India,Export,CHN,China,70,Glass and glassware,,18210659.31,18210659.31
+2022,IND,India,Import,CHN,China,76,Aluminium and articles thereof,1371921263,,1371921263
+2022,IND,India,Export,CHN,China,76,Aluminium and articles thereof,,368955212.9,368955212.9
+2025,IND,India,Export,CHN,China,70,Glass and glassware,,15397608.55,15397608.55
+2025,IND,India,Export,CHN,China,76,Aluminium and articles thereof,,336976993.9,336976993.9
+2024,IND,India,Export,CHN,China,70,Glass and glassware,,20971452.15,20971452.15
+2024,IND,India,Export,CHN,China,76,Aluminium and articles thereof,,278838608.5,278838608.5
+2024,IND,India,Import,CHN,China,70,Glass and glassware,1246528087,,1246528087
+2024,IND,India,Import,CHN,China,76,Aluminium and articles thereof,1815122885,,1815122885
+2025,IND,India,Import,CHN,China,70,Glass and glassware,1669448788,,1669448788
+2025,IND,India,Import,CHN,China,76,Aluminium and articles thereof,2057712791,,2057712791
+2023,IND,India,Import,CHN,China,70,Glass and glassware,1037904629,,1037904629
+2023,IND,India,Import,CHN,China,76,Aluminium and articles thereof,1423647210,,1423647210
+2023,IND,India,Export,CHN,China,76,Aluminium and articles thereof,,226373080.5,226373080.5
+2023,IND,India,Export,CHN,China,70,Glass and glassware,,21075711.91,21075711.91
+2022,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,113181737.5,,113181737.5
+2022,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,,95149237.56,95149237.56
+2025,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,,161319339.8,161319339.8
+2025,IND,India,Import,CHN,China,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,5530680.463,,5530680.463
+2019,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",791043559.3,0,791043559.3
+2021,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",0,152458659.7,152458659.7
+2019,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",0,104343785,104343785
+2020,IND,India,Export,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",0,92882574.93,92882574.93
+2020,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",620036785.1,0,620036785.1
+2021,IND,India,Import,CHN,China,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",881314793.9,0,881314793.9
+2024,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,934809319.4,,934809319.4
+2025,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,,15681617.38,15681617.38
+2022,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,1164788697,,1164788697
+2022,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,,5842129.962,5842129.962
+2024,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,,25101891.71,25101891.71
+2023,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,1365722464,,1365722464
+2023,IND,India,Export,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,,7170151.038,7170151.038
+2025,IND,India,Import,CHN,China,54,Man-made filaments; strip and the like of man-made textile materials,1253351948,,1253351948
+2024,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,,97781159.85,97781159.85
+2023,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,107336133.4,,107336133.4
+2023,IND,India,Export,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,,87251346.21,87251346.21
+2024,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,108757684.1,,108757684.1
+2025,IND,India,Import,CHN,China,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,107270855.2,,107270855.2
+2025,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",,195931.487,195931.487
+2022,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",3634750.523,,3634750.523
+2022,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",,282054.669,282054.669
+2024,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",,88323.763,88323.763
+2023,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",3189063.075,,3189063.075
+2023,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",,107428.34,107428.34
+2024,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",4314440.191,,4314440.191
+2025,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",3490187.376,,3490187.376
+2019,IND,India,Import,CHN,China,1,Animals; live,6057.503,0,6057.503
+2020,IND,India,Import,CHN,China,1,Animals; live,39655.617,0,39655.617
+2021,IND,India,Import,CHN,China,1,Animals; live,10335.016,0,10335.016
+2020,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",21716866.76,0,21716866.76
+2021,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",21602980.35,0,21602980.35
+2019,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",967793516.7,0,967793516.7
+2021,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",0,14125872.17,14125872.17
+2019,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",0,13762348.35,13762348.35
+2020,IND,India,Export,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",0,12664639.36,12664639.36
+2020,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",572159727.3,0,572159727.3
+2021,IND,India,Import,CHN,China,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",716495962.7,0,716495962.7
+2019,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",547407528,0,547407528
+2021,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",0,1749250038,1749250038
+2019,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",0,2083117443,2083117443
+2020,IND,India,Export,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",0,1205912689,1205912689
+2020,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",288800246.4,0,288800246.4
+2021,IND,India,Import,CHN,China,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",787203035.5,0,787203035.5
+2019,IND,India,Import,CHN,China,73,Iron or steel articles,1696866061,0,1696866061
+2021,IND,India,Export,CHN,China,73,Iron or steel articles,0,98032046.67,98032046.67
+2019,IND,India,Export,CHN,China,73,Iron or steel articles,0,81471109.19,81471109.19
+2020,IND,India,Export,CHN,China,73,Iron or steel articles,0,66566905.34,66566905.34
+2020,IND,India,Import,CHN,China,73,Iron or steel articles,1234497207,0,1234497207
+2021,IND,India,Import,CHN,China,73,Iron or steel articles,1627609331,0,1627609331
+2025,IND,India,Export,CHN,China,75,Nickel and articles thereof,,5974675.799,5974675.799
+2022,IND,India,Import,CHN,China,75,Nickel and articles thereof,125941959.9,,125941959.9
+2022,IND,India,Export,CHN,China,75,Nickel and articles thereof,,21058143.18,21058143.18
+2024,IND,India,Export,CHN,China,75,Nickel and articles thereof,,10417182.93,10417182.93
+2023,IND,India,Import,CHN,China,75,Nickel and articles thereof,190447559.5,,190447559.5
+2023,IND,India,Export,CHN,China,75,Nickel and articles thereof,,9064259.711,9064259.711
+2024,IND,India,Import,CHN,China,75,Nickel and articles thereof,184504118,,184504118
+2025,IND,India,Import,CHN,China,75,Nickel and articles thereof,243503004.1,,243503004.1
+2025,IND,India,Export,CHN,China,88,"Aircraft, spacecraft, and parts thereof",,54580774.02,54580774.02
+2025,IND,India,Import,CHN,China,88,"Aircraft, spacecraft, and parts thereof",22386385.3,,22386385.3
+2022,IND,India,Import,CHN,China,88,"Aircraft, spacecraft, and parts thereof",7119362.861,,7119362.861
+2022,IND,India,Export,CHN,China,88,"Aircraft, spacecraft, and parts thereof",,22057154.82,22057154.82
+2023,IND,India,Export,CHN,China,88,"Aircraft, spacecraft, and parts thereof",,12933524.58,12933524.58
+2023,IND,India,Import,CHN,China,88,"Aircraft, spacecraft, and parts thereof",12472546.06,,12472546.06
+2024,IND,India,Export,CHN,China,88,"Aircraft, spacecraft, and parts thereof",,144107658.2,144107658.2
+2024,IND,India,Import,CHN,China,88,"Aircraft, spacecraft, and parts thereof",15716592.87,,15716592.87
+2025,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,246639899.7,,246639899.7
+2022,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",55308137.6,,55308137.6
+2022,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",,753.194,753.194
+2023,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,,3438755.008,3438755.008
+2023,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,207092038.5,,207092038.5
+2024,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,,136362.243,136362.243
+2024,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",,11863.614,11863.614
+2025,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",831425649.6,,831425649.6
+2022,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,62544182.17,,62544182.17
+2022,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,,411111.274,411111.274
+2025,IND,India,Export,CHN,China,91,Clocks and watches and parts thereof,,233293.846,233293.846
+2025,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",,18483.088,18483.088
+2023,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",421987314.9,,421987314.9
+2023,IND,India,Export,CHN,China,89,"Ships, boats and floating structures",,124447.769,124447.769
+2024,IND,India,Import,CHN,China,89,"Ships, boats and floating structures",335159445.1,,335159445.1
+2024,IND,India,Import,CHN,China,91,Clocks and watches and parts thereof,218496507.5,,218496507.5
+2025,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,,7513905.006,7513905.006
+2022,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,444188534.4,,444188534.4
+2022,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,,7044196.772,7044196.772
+2024,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,,8196758.337,8196758.337
+2023,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,458615588.6,,458615588.6
+2023,IND,India,Export,CHN,China,96,Miscellaneous manufactured articles,,7057492.435,7057492.435
+2024,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,440160770.4,,440160770.4
+2025,IND,India,Import,CHN,China,96,Miscellaneous manufactured articles,393967890.9,,393967890.9
+2019,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",3210876.809,0,3210876.809
+2021,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",0,146392.195,146392.195
+2019,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",0,176611.938,176611.938
+2020,IND,India,Export,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",0,109830.332,109830.332
+2020,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",2375656.957,0,2375656.957
+2021,IND,India,Import,CHN,China,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",3100182.935,0,3100182.935
+2019,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",33356733.13,0,33356733.13
+2021,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",0,9996289.397,9996289.397
+2019,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",0,13074880.32,13074880.32
+2020,IND,India,Export,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",0,11153525.89,11153525.89
+2020,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",24419666.23,0,24419666.23
+2021,IND,India,Import,CHN,China,20,"Preparations of vegetables, fruit, nuts or other parts of plants",25215196.84,0,25215196.84
+2022,IND,India,Import,CHN,China,30,Pharmaceutical products,179554834.6,,179554834.6
+2022,IND,India,Export,CHN,China,30,Pharmaceutical products,,52226545.18,52226545.18
+2025,IND,India,Export,CHN,China,30,Pharmaceutical products,,80372484.44,80372484.44
+2024,IND,India,Export,CHN,China,30,Pharmaceutical products,,83987340.08,83987340.08
+2023,IND,India,Import,CHN,China,30,Pharmaceutical products,172814144.9,,172814144.9
+2023,IND,India,Export,CHN,China,30,Pharmaceutical products,,74038661.16,74038661.16
+2024,IND,India,Import,CHN,China,30,Pharmaceutical products,196233881.4,,196233881.4
+2025,IND,India,Import,CHN,China,30,Pharmaceutical products,196754376.5,,196754376.5
+2024,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",129437636.5,,129437636.5
+2025,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",145530846.1,,145530846.1
+2022,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",111087364.2,,111087364.2
+2022,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",,1695217.846,1695217.846
+2023,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",112133400.9,,112133400.9
+2025,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",,2226875.742,2226875.742
+2024,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",,2361623.649,2361623.649
+2023,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",,1923039.423,1923039.423
+2025,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",,306.484,306.484
+2022,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",35707169.5,,35707169.5
+2022,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",,222.721,222.721
+2024,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",,1287.726,1287.726
+2023,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",44371545.24,,44371545.24
+2023,IND,India,Export,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",,557.088,557.088
+2024,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",48634587.62,,48634587.62
+2025,IND,India,Import,CHN,China,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",39318636.06,,39318636.06
+2019,IND,India,Import,CHN,China,79,Zinc and articles thereof,11233450.84,0,11233450.84
+2021,IND,India,Export,CHN,China,79,Zinc and articles thereof,0,17503440,17503440
+2019,IND,India,Export,CHN,China,79,Zinc and articles thereof,0,90995088.92,90995088.92
+2020,IND,India,Export,CHN,China,79,Zinc and articles thereof,0,16892109.81,16892109.81
+2020,IND,India,Import,CHN,China,79,Zinc and articles thereof,5404058.992,0,5404058.992
+2021,IND,India,Import,CHN,China,79,Zinc and articles thereof,7969404.31,0,7969404.31
+2025,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,,10025475.67,10025475.67
+2025,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,175145349,,175145349
+2022,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,155085720.8,,155085720.8
+2022,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,,12702181.93,12702181.93
+2023,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,,42540086.49,42540086.49
+2023,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,158950161.7,,158950161.7
+2024,IND,India,Export,CHN,China,44,Wood and articles of wood; wood charcoal,,12850260.5,12850260.5
+2024,IND,India,Import,CHN,China,44,Wood and articles of wood; wood charcoal,166918297.7,,166918297.7
+2019,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1270654511,0,1270654511
+2021,IND,India,Export,CHN,China,38,Chemical products n.e.c.,0,203413192.7,203413192.7
+2019,IND,India,Export,CHN,China,38,Chemical products n.e.c.,0,146940407.9,146940407.9
+2020,IND,India,Export,CHN,China,38,Chemical products n.e.c.,0,155385236.4,155385236.4
+2020,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1240979642,0,1240979642
+2021,IND,India,Import,CHN,China,38,Chemical products n.e.c.,1707679976,0,1707679976
+2019,IND,India,Import,CHN,China,72,Iron and steel,1261532606,0,1261532606
+2021,IND,India,Export,CHN,China,72,Iron and steel,0,1468488660,1468488660
+2019,IND,India,Export,CHN,China,72,Iron and steel,0,568785080.9,568785080.9
+2020,IND,India,Export,CHN,China,72,Iron and steel,0,2411983606,2411983606
+2020,IND,India,Import,CHN,China,72,Iron and steel,835081957.6,0,835081957.6
+2021,IND,India,Import,CHN,China,72,Iron and steel,1178121971,0,1178121971
+2022,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",30631676223,,30631676223
+2022,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",,633774439.9,633774439.9
+2025,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",,2610131786,2610131786
+2025,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",56977112293,,56977112293
+2023,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",,677664364.9,677664364.9
+2023,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",44151363869,,44151363869
+2024,IND,India,Export,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",,798218597.1,798218597.1
+2024,IND,India,Import,CHN,China,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",47669497356,,47669497356
+2022,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,2545489.038,,2545489.038
+2022,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,,17371.63,17371.63
+2025,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,,1178776.231,1178776.231
+2024,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,,39931.991,39931.991
+2023,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,1384730.728,,1384730.728
+2023,IND,India,Export,CHN,China,97,Works of art; collectors' pieces and antiques,,28422.414,28422.414
+2024,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,5341177.694,,5341177.694
+2025,IND,India,Import,CHN,China,97,Works of art; collectors' pieces and antiques,5211885.412,,5211885.412
+2019,IND,India,Import,CHN,China,52,Cotton,124391131.4,0,124391131.4
+2021,IND,India,Export,CHN,China,52,Cotton,0,1682762480,1682762480
+2019,IND,India,Export,CHN,China,52,Cotton,0,1043236397,1043236397
+2020,IND,India,Export,CHN,China,52,Cotton,0,1039142187,1039142187
+2020,IND,India,Import,CHN,China,52,Cotton,65938849.49,0,65938849.49
+2021,IND,India,Import,CHN,China,52,Cotton,94003109.07,0,94003109.07
+2019,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",5927714.821,0,5927714.821
+2021,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",0,78275206.79,78275206.79
+2019,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",0,46108738.81,46108738.81
+2020,IND,India,Export,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",0,114250832.4,114250832.4
+2020,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",10509589.05,0,10509589.05
+2021,IND,India,Import,CHN,China,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",8038210.615,0,8038210.615
+2025,IND,India,Import,CHN,China,1,Animals; live,841188.481,,841188.481
+2022,IND,India,Import,CHN,China,1,Animals; live,56505.626,,56505.626
+2023,IND,India,Import,CHN,China,1,Animals; live,66471.248,,66471.248
+2024,IND,India,Import,CHN,China,1,Animals; live,182746.632,,182746.632
+2025,IND,India,Export,CHN,China,65,Headgear and parts thereof,,231930.833,231930.833
+2022,IND,India,Import,CHN,China,65,Headgear and parts thereof,26533038.64,,26533038.64
+2022,IND,India,Export,CHN,China,65,Headgear and parts thereof,,297812.629,297812.629
+2024,IND,India,Export,CHN,China,65,Headgear and parts thereof,,171284.918,171284.918
+2023,IND,India,Import,CHN,China,65,Headgear and parts thereof,31336512.68,,31336512.68
+2023,IND,India,Export,CHN,China,65,Headgear and parts thereof,,191473.841,191473.841
+2024,IND,India,Import,CHN,China,65,Headgear and parts thereof,25258236.91,,25258236.91
+2025,IND,India,Import,CHN,China,65,Headgear and parts thereof,30491540.93,,30491540.93
+2019,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",3824712.552,0,3824712.552
+2019,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",87785142.84,0,87785142.84
+2021,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",0,519495.328,519495.328
+2021,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",0,1666637.031,1666637.031
+2025,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",,3544553.736,3544553.736
+2019,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",0,378858.208,378858.208
+2019,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",0,1959697.023,1959697.023
+2020,IND,India,Export,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",0,224817.616,224817.616
+2020,IND,India,Export,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",0,1905499.307,1905499.307
+2022,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",923184.886,,923184.886
+2022,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",,1939121.154,1939121.154
+2024,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",,2820426.083,2820426.083
+2023,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",1147113.515,,1147113.515
+2023,IND,India,Export,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",,3064082.14,3064082.14
+2024,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",1174893.749,,1174893.749
+2025,IND,India,Import,CHN,China,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",1864540.23,,1864540.23
+2020,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",3049604.949,0,3049604.949
+2020,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",60900344.48,0,60900344.48
+2021,IND,India,Import,CHN,China,6,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",7571272.233,0,7571272.233
+2021,IND,India,Import,CHN,China,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",98481469.19,0,98481469.19
+2019,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,32434397.61,0,32434397.61
+2021,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,0,5211156.918,5211156.918
+2019,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,0,1632142.818,1632142.818
+2020,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,0,4303833.157,4303833.157
+2020,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,25895367.52,0,25895367.52
+2021,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,34231337.89,0,34231337.89
+2019,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,25119868.96,0,25119868.96
+2021,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,0,3050939.455,3050939.455
+2019,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,0,5324395.975,5324395.975
+2020,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,0,8381807.25,8381807.25
+2020,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,21256105.63,0,21256105.63
+2021,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,25546126.75,0,25546126.75
+2025,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",,164479864.2,164479864.2
+2022,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",1802855962,,1802855962
+2022,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",,142943572.3,142943572.3
+2024,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",,135237597.2,135237597.2
+2023,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",1883979317,,1883979317
+2023,IND,India,Export,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",,119435401,119435401
+2024,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2071827232,,2071827232
+2025,IND,India,Import,CHN,China,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2760588185,,2760588185
+2022,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,33367289.3,,33367289.3
+2022,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,,3374723.143,3374723.143
+2025,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,,5971632.281,5971632.281
+2024,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,,5462215.669,5462215.669
+2023,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,36224015.24,,36224015.24
+2023,IND,India,Export,CHN,China,92,Musical instruments; parts and accessories of such articles,,5804118.883,5804118.883
+2024,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,36402364.35,,36402364.35
+2025,IND,India,Import,CHN,China,92,Musical instruments; parts and accessories of such articles,42426746.97,,42426746.97
+2019,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",350665969.9,0,350665969.9
+2021,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",0,13946799.29,13946799.29
+2019,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",0,25251280.65,25251280.65
+2020,IND,India,Export,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",0,10468567.76,10468567.76
+2020,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",124618189.1,0,124618189.1
+2021,IND,India,Import,CHN,China,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",165545616.1,0,165545616.1
+2022,IND,India,Import,CHN,China,99,Commodities not specified according to kind,212522589.8,,212522589.8
+2022,IND,India,Export,CHN,China,99,Commodities not specified according to kind,,80898.469,80898.469
+2025,IND,India,Export,CHN,China,99,Commodities not specified according to kind,,128608.504,128608.504
+2024,IND,India,Export,CHN,China,99,Commodities not specified according to kind,,1381871.749,1381871.749
+2023,IND,India,Import,CHN,China,99,Commodities not specified according to kind,246085191.7,,246085191.7
+2023,IND,India,Export,CHN,China,99,Commodities not specified according to kind,,995971.325,995971.325
+2024,IND,India,Import,CHN,China,99,Commodities not specified according to kind,80340401.66,,80340401.66
+2025,IND,India,Import,CHN,China,99,Commodities not specified according to kind,137798152.1,,137798152.1
+2019,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,19125091.42,0,19125091.42
+2019,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",157283443.7,0,157283443.7
+2021,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,0,3023149.822,3023149.822
+2021,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",0,782748114.7,782748114.7
+2019,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,0,2322136.673,2322136.673
+2019,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",0,632930291.5,632930291.5
+2020,IND,India,Export,CHN,China,21,Miscellaneous edible preparations,0,2414386.731,2414386.731
+2020,IND,India,Export,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",0,630610293.2,630610293.2
+2020,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,24644968.52,0,24644968.52
+2020,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",102002376.1,0,102002376.1
+2021,IND,India,Import,CHN,China,21,Miscellaneous edible preparations,32009376.55,0,32009376.55
+2021,IND,India,Import,CHN,China,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",161643538.7,0,161643538.7
+2024,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,58383178.07,,58383178.07
+2025,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,,16390780.41,16390780.41
+2022,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,40731725.95,,40731725.95
+2022,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,,12615806.86,12615806.86
+2024,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,,18819083.16,18819083.16
+2023,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,47897287.23,,47897287.23
+2023,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,,14661325.45,14661325.45
+2025,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,66649343.62,,66649343.62
+2025,IND,India,Export,CHN,China,80,Tin; articles thereof,,335280.312,335280.312
+2022,IND,India,Import,CHN,China,80,Tin; articles thereof,3616641.361,,3616641.361
+2022,IND,India,Export,CHN,China,80,Tin; articles thereof,,164952.89,164952.89
+2024,IND,India,Export,CHN,China,80,Tin; articles thereof,,192182.041,192182.041
+2023,IND,India,Import,CHN,China,80,Tin; articles thereof,4930352.073,,4930352.073
+2023,IND,India,Export,CHN,China,80,Tin; articles thereof,,210245.864,210245.864
+2024,IND,India,Import,CHN,China,80,Tin; articles thereof,11621713.05,,11621713.05
+2025,IND,India,Import,CHN,China,80,Tin; articles thereof,115787231.7,,115787231.7
+2025,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",,12346882.37,12346882.37
+2022,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",546258947.1,,546258947.1
+2022,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",,16187121.77,16187121.77
+2024,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",,10618345.34,10618345.34
+2023,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",512649221.2,,512649221.2
+2023,IND,India,Export,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",,9879838.864,9879838.864
+2024,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",516479923.6,,516479923.6
+2025,IND,India,Import,CHN,China,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",566323912.5,,566323912.5
+2019,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,7774138.984,0,7774138.984
+2021,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,0,61945017.45,61945017.45
+2019,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,0,15051641.59,15051641.59
+2020,IND,India,Export,CHN,China,17,Sugars and sugar confectionery,0,49785900.86,49785900.86
+2020,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,4092034.65,0,4092034.65
+2021,IND,India,Import,CHN,China,17,Sugars and sugar confectionery,6526653.267,0,6526653.267
+2019,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",17245679.6,0,17245679.6
+2021,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",0,938843.196,938843.196
+2019,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",0,3383023.057,3383023.057
+2020,IND,India,Export,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",0,2296108.742,2296108.742
+2020,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",10458126.84,0,10458126.84
+2021,IND,India,Import,CHN,China,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",14970527.06,0,14970527.06
+2019,IND,India,Import,CHN,China,24,Tobacco and manufactured tobacco substitutes,3499388.624,0,3499388.624
+2021,IND,India,Export,CHN,China,24,Tobacco and manufactured tobacco substitutes,0,698111.557,698111.557
+2022,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",209344457.6,,209344457.6
+2022,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",,126563366.9,126563366.9
+2019,IND,India,Export,CHN,China,24,Tobacco and manufactured tobacco substitutes,0,401664.625,401664.625
+2020,IND,India,Export,CHN,China,24,Tobacco and manufactured tobacco substitutes,0,341724.172,341724.172
+2025,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",,100262638.9,100262638.9
+2024,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",,97878011.68,97878011.68
+2024,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",276471201.3,,276471201.3
+2025,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",276939407.7,,276939407.7
+2020,IND,India,Import,CHN,China,24,Tobacco and manufactured tobacco substitutes,6920633.65,0,6920633.65
+2021,IND,India,Import,CHN,China,24,Tobacco and manufactured tobacco substitutes,5304404.912,0,5304404.912
+2023,IND,India,Import,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",256226841.1,,256226841.1
+2023,IND,India,Export,CHN,China,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",,111935227.2,111935227.2
+2025,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",,72442.588,72442.588
+2025,IND,India,Import,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",2320660.153,,2320660.153
+2022,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",,100186.369,100186.369
+2023,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",,8647.776,8647.776
+2024,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",,55429.04,55429.04
+2019,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",9913361.989,0,9913361.989
+2021,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",0,662694035.2,662694035.2
+2019,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",0,444904355,444904355
+2020,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",0,608718257.3,608718257.3
+2020,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",13206958.31,0,13206958.31
+2021,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",14841951.42,0,14841951.42
+2025,IND,India,Export,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",,285535.148,285535.148
+2025,IND,India,Import,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",163640.778,,163640.778
+2022,IND,India,Import,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",1902796.819,,1902796.819
+2022,IND,India,Export,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",,422796.989,422796.989
+2023,IND,India,Export,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",,360847.939,360847.939
+2023,IND,India,Import,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",199221.241,,199221.241
+2024,IND,India,Export,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",,286969.756,286969.756
+2024,IND,India,Import,CHN,China,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",149131.533,,149131.533
+2025,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,,98.845,98.845
+2025,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,30618606.92,,30618606.92
+2022,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,53619078.01,,53619078.01
+2022,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,,189212.113,189212.113
+2023,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,,4910021.861,4910021.861
+2023,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,19339038.7,,19339038.7
+2024,IND,India,Export,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,,4670822.721,4670822.721
+2024,IND,India,Import,CHN,China,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,26559782.41,,26559782.41
+2021,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",0,15624.609,15624.609
+2019,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",0,6816.223,6816.223
+2020,IND,India,Export,CHN,China,4,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",0,110690.047,110690.047
+2025,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",,3070165.166,3070165.166
+2022,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",6282850.277,,6282850.277
+2022,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",,207499.147,207499.147
+2024,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",,722513.19,722513.19
+2023,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",3071466.445,,3071466.445
+2023,IND,India,Export,CHN,China,22,"Beverages, spirits and vinegar",,854012.547,854012.547
+2024,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",4806800.431,,4806800.431
+2025,IND,India,Import,CHN,China,22,"Beverages, spirits and vinegar",8367329.221,,8367329.221
+2022,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",60707736.79,,60707736.79
+2022,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",,2982250.421,2982250.421
+2025,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",,2224578.801,2224578.801
+2024,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",,1845656,1845656
+2023,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",64402931.9,,64402931.9
+2023,IND,India,Export,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",,2178917.83,2178917.83
+2024,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",61921638.35,,61921638.35
+2025,IND,India,Import,CHN,China,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",70228006.07,,70228006.07
+2019,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",205387742,0,205387742
+2021,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",0,124175905.4,124175905.4
+2019,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",0,101387965.7,101387965.7
+2020,IND,India,Export,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",0,58651658.64,58651658.64
+2020,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",103595499.1,0,103595499.1
+2021,IND,India,Import,CHN,China,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",206753282.5,0,206753282.5
+2019,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,145731403.6,0,145731403.6
+2021,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,0,3243143.069,3243143.069
+2019,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,0,2279840.276,2279840.276
+2020,IND,India,Export,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,0,1164724.757,1164724.757
+2020,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,139454202.1,0,139454202.1
+2021,IND,India,Import,CHN,China,35,Albuminoidal substances; modified starches; glues; enzymes,208609543.5,0,208609543.5
+2025,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,,231626602.9,231626602.9
+2025,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,35167591.08,,35167591.08
+2022,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,10081357.73,,10081357.73
+2022,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,,120107476.6,120107476.6
+2023,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,,93130509.23,93130509.23
+2023,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,29224256.75,,29224256.75
+2024,IND,India,Export,CHN,China,7,Vegetables and certain roots and tubers; edible,,106134649.5,106134649.5
+2024,IND,India,Import,CHN,China,7,Vegetables and certain roots and tubers; edible,33602160.36,,33602160.36
+2019,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",427989111.3,0,427989111.3
+2021,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",0,6553574.709,6553574.709
+2019,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",0,6631614.352,6631614.352
+2020,IND,India,Export,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",0,5951593.602,5951593.602
+2020,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",294789567.8,0,294789567.8
+2021,IND,India,Import,CHN,China,95,"Toys, games and sports requisites; parts and accessories thereof",250509307.5,0,250509307.5
+2025,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",,663062292.8,663062292.8
+2022,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",9976955.427,,9976955.427
+2022,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",,465257508.3,465257508.3
+2024,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",,675539921.6,675539921.6
+2023,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",56004244.47,,56004244.47
+2023,IND,India,Export,CHN,China,9,"Coffee, tea, mate and spices",,649245924.5,649245924.5
+2024,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",20215745.87,,20215745.87
+2025,IND,India,Import,CHN,China,9,"Coffee, tea, mate and spices",9483083.482,,9483083.482
+2024,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,60580709.21,,60580709.21
+2025,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,,198893.929,198893.929
+2022,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,50814379.07,,50814379.07
+2022,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,,119365.535,119365.535
+2024,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,,292412.566,292412.566
+2023,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,54576623.37,,54576623.37
+2023,IND,India,Export,CHN,China,37,Photographic or cinematographic goods,,136408.253,136408.253
+2025,IND,India,Import,CHN,China,37,Photographic or cinematographic goods,67974675.63,,67974675.63
+2019,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,36205037.82,0,36205037.82
+2021,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,0,14468921.93,14468921.93
+2019,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,0,15365240.14,15365240.14
+2020,IND,India,Export,CHN,China,57,Carpets and other textile floor coverings,0,13136375.83,13136375.83
+2020,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,18411004.17,0,18411004.17
+2021,IND,India,Import,CHN,China,57,Carpets and other textile floor coverings,18519288.05,0,18519288.05
+2025,IND,India,Export,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",,1200771266,1200771266
+2022,IND,India,Import,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",21715812534,,21715812534
+2022,IND,India,Export,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",,993682478,993682478
+2024,IND,India,Export,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",,1118963369,1118963369
+2023,IND,India,Import,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",24700595481,,24700595481
+2023,IND,India,Export,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",,942681987.5,942681987.5
+2024,IND,India,Import,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",26997703294,,26997703294
+2025,IND,India,Import,CHN,China,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",31512879614,,31512879614
+2019,IND,India,Import,CHN,China,55,Man-made staple fibres,366461861.3,0,366461861.3
+2021,IND,India,Export,CHN,China,55,Man-made staple fibres,0,54828828.73,54828828.73
+2024,IND,India,Import,CHN,China,78,Lead and articles thereof,782852.99,,782852.99
+2025,IND,India,Export,CHN,China,78,Lead and articles thereof,,9615209.637,9615209.637
+2022,IND,India,Import,CHN,China,78,Lead and articles thereof,883642.588,,883642.588
+2022,IND,India,Export,CHN,China,78,Lead and articles thereof,,3775.932,3775.932
+2019,IND,India,Export,CHN,China,55,Man-made staple fibres,0,63572917.68,63572917.68
+2020,IND,India,Export,CHN,China,55,Man-made staple fibres,0,20638181.03,20638181.03
+2024,IND,India,Export,CHN,China,78,Lead and articles thereof,,3950027.008,3950027.008
+2025,IND,India,Import,CHN,China,78,Lead and articles thereof,930322.985,,930322.985
+2020,IND,India,Import,CHN,China,55,Man-made staple fibres,314766475.1,0,314766475.1
+2021,IND,India,Import,CHN,China,55,Man-made staple fibres,440207454.3,0,440207454.3
+2023,IND,India,Import,CHN,China,78,Lead and articles thereof,687647.129,,687647.129
+2023,IND,India,Export,CHN,China,78,Lead and articles thereof,,52149.086,52149.086
+2025,IND,India,Export,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",,1565586.041,1565586.041
+2022,IND,India,Import,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",970134.181,,970134.181
+2022,IND,India,Export,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",,2722804.242,2722804.242
+2024,IND,India,Export,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",,1461726.33,1461726.33
+2023,IND,India,Import,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",577895.585,,577895.585
+2023,IND,India,Export,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",,1842709.034,1842709.034
+2024,IND,India,Import,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",453034.276,,453034.276
+2025,IND,India,Import,CHN,China,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",575118.943,,575118.943
+2019,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",228554868.7,0,228554868.7
+2021,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",0,1311141.98,1311141.98
+2019,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",0,1903718.818,1903718.818
+2020,IND,India,Export,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",0,687482.643,687482.643
+2020,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",166647202.5,0,166647202.5
+2021,IND,India,Import,CHN,China,81,"Metals; n.e.c., cermets and articles thereof",286101473.9,0,286101473.9
+2022,IND,India,Import,CHN,China,72,Iron and steel,1980993431,,1980993431
+2022,IND,India,Export,CHN,China,72,Iron and steel,,442846513.4,442846513.4
+2025,IND,India,Export,CHN,China,72,Iron and steel,,188440088,188440088
+2024,IND,India,Export,CHN,China,72,Iron and steel,,246662493.9,246662493.9
+2023,IND,India,Import,CHN,China,72,Iron and steel,2617086967,,2617086967
+2023,IND,India,Export,CHN,China,72,Iron and steel,,529394915.7,529394915.7
+2024,IND,India,Import,CHN,China,72,Iron and steel,2991839162,,2991839162
+2025,IND,India,Import,CHN,China,72,Iron and steel,1674010611,,1674010611
+2019,IND,India,Import,CHN,China,80,Tin; articles thereof,6863979.148,0,6863979.148
+2021,IND,India,Export,CHN,China,80,Tin; articles thereof,0,19935.641,19935.641
+2020,IND,India,Export,CHN,China,80,Tin; articles thereof,0,1566.781,1566.781
+2020,IND,India,Import,CHN,China,80,Tin; articles thereof,2957613.276,0,2957613.276
+2021,IND,India,Import,CHN,China,80,Tin; articles thereof,4027717.449,0,4027717.449
